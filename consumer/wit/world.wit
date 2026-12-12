@@ -16,6 +16,7 @@ interface changes {
 }
 
 world consumer {
+  import mods:provider/api@0.1.0;
   import watane:host/state@0.1.0;
   import changes;
   export api;
